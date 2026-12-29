@@ -1,0 +1,25 @@
+CHLORIDE RANGE
+        kit   n  sessions  mean_error  median_error  sd_error
+High range 264         3   32.196970          40.0 26.300816
+ Low range 603        10    5.317579           7.0  6.522187
+OTHER PRIOR
+ parameter   n  sessions  mean_error  median_error  sd_error
+  Ammonia 345         5    0.050899           0.0  0.070286
+  Nitrate 335         5   -0.573433          -1.0  2.809028
+       OP 381         5    0.005266           0.0  0.044682
+       pH 380         6    0.019079           0.0  0.235695
+OTHER RETAIN ZERO
+ parameter   n  sessions  mean_error  median_error  sd_error
+  Ammonia 345         5    0.050899           0.0  0.070286
+  Nitrate 335         5   -0.573433          -1.0  2.809028
+       OP 382         5    0.004939           0.0  0.045082
+       pH 380         6    0.019079           0.0  0.235695
+OTHER ALL
+ parameter   n  sessions  mean_error  median_error  sd_error
+  Ammonia 345         5    0.050899      0.000000  0.070286
+  Nitrate 335         5   -0.573433     -1.000000  2.809028
+       OP 399         6    0.009650      0.003333  0.106539
+       pH 380         6    0.019079      0.000000  0.235695
+OP recipe instead of stated .088; exclude2020 0.0060452156279533625
+SPRING2013 excluded [{'parameter': 'Chloride', 'session': 'Spr 2013', 'reason': 'documented preparation QC failure', 'numeric_n': 70}]
+PASS: independent chloride and other QA aggregation assertions

@@ -1,7 +1,19 @@
-# Data files (too large for git)
+# Generated or legacy raw exports; track the pinned manuscript input explicitly.
 data/raw/*.csv
+!data/raw/arcgis_volunteer_all_params.csv
+!data/raw/arcgis_volunteer_all_params_full.csv
+!data/raw/arcgis_volunteer_chloride.csv
+!data/raw/oklahoma_chloride.csv
+!data/raw/oklahoma_chloride_backup_20260211.csv
+!data/raw/oklahoma_dissolved_oxygen_do.csv
+!data/raw/oklahoma_flow.csv
+!data/raw/oklahoma_nitrate.csv
+!data/raw/oklahoma_orthophosphate.csv
+!data/raw/oklahoma_ph.csv
+!data/raw/oklahoma_phosphorus.csv
 data/raw/*.zip
 data/processed/*.csv
+!data/processed/professional_chloride.csv
 data/outputs/*.csv
 data/outputs/*.txt
 data/outputs/*.json

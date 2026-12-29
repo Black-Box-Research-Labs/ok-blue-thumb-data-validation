@@ -1,0 +1,58 @@
+[
+  {
+    "sheet": "Spr 2025",
+    "header": "County | Date | Chloride | Dry Lot# | Liquid Lot# | Chloride: 2.24ml of 12500mg/L standard diluted to 1 L with de-ionized water = 28 mg/L Cl. (should be 6 drops via the low range test)"
+  },
+  {
+    "sheet": "Spr 2023",
+    "header": "County | Date | Chloride | Dry Lot# | Wet Lot# | Comments | Chloride: 6.69ml of 12,5000mg/L Cl standard diluted to 1L with de-ionized water = 87mg/L Cl  (*2 std solutions tested at 95mg/L and the spare solution tested at 90mg/L) "
+  },
+  {
+    "sheet": "Fall 2021",
+    "header": "County | Date | Chloride | Dry Lot# | Liquid Lot# | Comments | Chloride:  2.24ml of 12500mg/L standard diluted to 1L with DI water for a result of 28mg/L Cl. I used 7 drops = 35mg/L. "
+  },
+  {
+    "sheet": "Fall 2019",
+    "header": "County | Date | Chloride | Dry Lot# | Liquid Lot# | Comments | Chloride:  14.4ml of 12500mg/L standard diluted to 1L with DI water for a result of 180mg/L Cl (9 drops using the high range). I used 12 drops. Volunteers should get anything from 9-12 drops, no more"
+  },
+  {
+    "sheet": "Fall 2017",
+    "header": "County | Date | Cl mg/L | dry Lot# | liquid Lot# | Comments | Chloride: 6.69ml of 12,5000mg/L Cl standard diluted to 1L with de-ionized water = 87mg/L Cl"
+  },
+  {
+    "sheet": "Spr 2016",
+    "header": "County | Date | Cl | Dry Lot# | Liquid Lot# | Chloride: 2.24ml of 12,500mg/L Cl standard diluted to 1 L with de-ionized water = 28 mg/L Cl."
+  },
+  {
+    "sheet": "Fall 2014",
+    "header": "County | Date | Cl mg/L | Dry Lot# | Liquid Lot# | Chloride:  14.4ml of 12500mg/L standard diluted to 1L with DI water for a result of 180mg/L Cl (9 drops using the high range)."
+  },
+  {
+    "sheet": "Spr 2013",
+    "header": "County | Date | Cl | Dry lot# | Liquid lot# | Comments | Chloride Standard Explanation: 3.00 ml of 12500 mg/L standard diluted to 1 L with de-ionized water was mixed and should have resulted in 37.5 mg/L Cl. When the mixture was tested it resulted in 65 mg/L Cl. The reagent expiration dates were good. Unknown expiration date for the standard as the label was cut through. It was marked as received by our office in 2009 and usually standards last for 5 years. The pipette was retested for calibration and passed. Re-cleaned all equipment, used different lot number of reagents, retested mixture and still resulted in 65 mg/L Cl. Created an second mixture of the same strength and resulted in 55 mg/L Cl. There was no time to order new standard and wait for it to come in. So both mixtures were combined in a drinking water gallon jug that was first rinsed with de-ionized water and then shaken to thoroughly mix. This solution was split in half to form two 2 solutions of the same strength. One solution resulted in 60 mg/L Cl and the other solution resulted in 65 mg/L Cl."
+  },
+  {
+    "sheet": "Fall 2011",
+    "header": "County | Date | Cl | Dry lot# | Liquid lot# | Comments | chloride standard = 90mg/L "
+  },
+  {
+    "sheet": "Sum 2010",
+    "header": "County | Date | mg/L Chloride | dry/liquid Reagents | Chloride:  1.76 ml of 12500 mg/L standard diluted to 1 L with de-ionized water = 22 mg/L Cl."
+  },
+  {
+    "sheet": "Sum 2009",
+    "header": "County | Date | Chloride | dry lot/liquid lot | Chloride (high range test):  20.8 ml of 12500 mg/L standard was diluted to 1 L with de-ionized water for a result of 260 mg/L Cl.  This should take 13 drops using the high range test.  [When we tested the result came out 13 drops with one set of reagents and 17 with another set of reagents.  We will figure this out later."
+  },
+  {
+    "sheet": "Sum 2008",
+    "header": "County | Date | Cl | Chloride:  1.76 ml of 12500 mg/L standard diluted to 1 L with de-ionized water = 22 mg/L Cl."
+  },
+  {
+    "sheet": "Fall 2007",
+    "header": "County | Chloride | Chloride:  1.76 mL of 12,500 mg/L standard in 1 L of DI water = 22 mg/L Cl.  The correct answer is 5 drops or <25 mg/L Cl."
+  },
+  {
+    "sheet": "Sum 2007",
+    "header": "County | Chloride | Chloride:  5.76 mL of 12,500 mg/L standard in 1 L of DI water = 72 mg/L Cl."
+  }
+]

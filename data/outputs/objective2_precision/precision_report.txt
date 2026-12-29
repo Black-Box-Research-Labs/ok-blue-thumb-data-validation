@@ -1,0 +1,145 @@
+OBJECTIVE 2: VOLUNTEER KIT PRECISION vs PROFESSIONAL FIELD PRECISION
+Generated: 2026-09-29 23:31:06
+
+======================================================================
+PART A: Within-Visit Replicate Precision (Volunteer Kits)
+======================================================================
+Agreement statistics from within-visit replicate readings (volunteer kits).
+All five parameters are included. Readings are taken from the per-range
+*_Final columns and combined on each parameter's *_Range flag, so visits
+run on a second test kit are not dropped. OP uses orthotest3/5 (their mg/L
+equivalents), per R. Bond's 2026-08-24 correction that the orthophosphate
+test is run twice like the others and orthotest1 is the background blank.
+One kit step is the modal non-zero difference between paired readings.
+
+  Chloride (3416 visits):
+    Exact agreement: 72.3%
+    Within 1 kit step: 97.4%
+    Mean abs diff: 2.3097 mg/L (0.31 kit steps)
+    Ranges combined: High Range n=543 step=20, Low Range n=2873 step=5
+    Median CV (non-zero readings only): 0.0%  [Q1=0.0%, Q3=4.3%]
+  DO (3424 visits):
+    Exact agreement: 56.7%
+    Within 1 kit step: 91.2%
+    Mean abs diff: 0.5400 mg/L (0.56 kit steps)
+    Ranges combined: High Range n=3321 step=1, Low Range n=103 step=0.2
+    Median CV (non-zero readings only): 0.0%  [Q1=0.0%, Q3=6.7%]
+  OP (3421 visits):
+    Exact agreement: 64.9%
+    Within 1 kit step: 83.6%
+    Mean abs diff: 0.0053 mg/L (0.54 kit steps)
+    Ranges combined: High Range n=6 step=0.333, Low Range n=3263 step=0.007, Mid Range n=152 step=0.033
+    Median CV (non-zero readings only): 0.0%  [Q1=0.0%, Q3=13.6%]
+  pH (3273 visits):
+    Exact agreement: 85.4%
+    Within 1 kit step: 90.4%
+    Mean abs diff: 0.0253 pH units (0.25 kit steps)
+    Ranges combined: single n=3273 step=0.1
+    Median CV (non-zero readings only): 0.0%  [Q1=0.0%, Q3=0.0%]
+  Nitrate (3425 visits):
+    Exact agreement: 96.6%
+    Within 1 kit step: 99.6%
+    Mean abs diff: 0.0337 mg/L (0.03 kit steps)
+    Ranges combined: single n=3425 step=1
+    Median CV (non-zero readings only): 0.0%  [Q1=0.0%, Q3=0.0%]
+
+======================================================================
+PART B: Temporal Field Precision — Volunteer vs Professional
+======================================================================
+CV = SD(all visits) / mean(all visits) × 100 per site.
+Sites with ≥3 visits only. Same truncation as GLMM.
+Professional subsampled to volunteer N (1000 bootstrap draws) per
+Joey's July 23 critique: unequal N inflates apparent precision.
+Test: Mann-Whitney U (two-sided).
+
+  Chloride:
+    Volunteer       (N=110 sites): median CV 33.8% [IQR 23.1–44.0%]
+    Professional    (N=541 sites, full): median CV 42.3% [IQR 29.1–62.3%]  MW p=0.0000
+    Pro subsampled  (N=110 sites, boot median): 42.5% [95% CI 37.0–48.5%]  MW p=0.0001
+
+  DO:
+    Volunteer       (N=135 sites): median CV 28.3% [IQR 23.1–34.9%]
+    Professional    (N=757 sites, full): median CV 33.4% [IQR 27.1–41.1%]  MW p=0.0000
+    Pro subsampled  (N=135 sites, boot median): 33.4% [95% CI 31.4–35.2%]  MW p=0.0000
+
+  pH:
+    Volunteer       (N=136 sites): median CV 2.8% [IQR 2.0–3.8%]
+    Professional    (N=755 sites, full): median CV 4.2% [IQR 3.1–5.6%]  MW p=0.0000
+    Pro subsampled  (N=136 sites, boot median): 4.2% [95% CI 3.9–4.5%]  MW p=0.0000
+
+  Nitrate:
+    Volunteer       (N=116 sites): median CV 149.5% [IQR 68.7–225.9%]
+    Professional    (N=599 sites, full): median CV 74.7% [IQR 57.2–100.4%]  MW p=0.0000
+    Pro subsampled  (N=116 sites, boot median): 74.9% [95% CI 67.8–81.0%]  MW p=0.0000
+
+  OP:
+    Volunteer       (N=60 sites): median CV 312.6% [IQR 174.5–453.3%]
+    Professional    (N=613 sites, full): median CV 93.5% [IQR 66.0–133.1%]  MW p=0.0000
+    Pro subsampled  (N=60 sites, boot median): 93.0% [95% CI 79.3–107.3%]  MW p=0.0000
+
+======================================================================
+PART C: Indoor QA Precision (inter-volunteer, Kim's data 2016–2026)
+======================================================================
+SD and CV of N volunteers reading the same known standard per session.
+
+Summary by parameter:
+           Sessions  N_total  Median_CV  Mean_CV  SD_CV
+Parameter                                              
+Ammonia           5      345      11.47    11.94   2.90
+Nitrate           5      335      27.63    27.69   6.22
+OP                5      381      18.97    39.99  44.50
+pH                6      380       3.40     3.02   1.14
+
+By session:
+              Session Parameter  N  Known_std  Mean_reading     SD   CV_%
+          Spr 2026-OP        OP 65      0.120        0.1267 0.0211  16.65
+       Spr 2024-pH,OP        OP 77      0.060        0.0719 0.0848 117.85
+Fall 2022-Ammonia, OP        OP 65      0.120        0.1302 0.0465  35.71
+          Spr 2019-OP        OP 89      0.088        0.0838 0.0159  18.97
+          Spr 2017-OP        OP 85      0.100        0.1043 0.0112  10.75
+Fall 2025-pH, Nitrate        pH 71      5.500        5.6845 0.1976   3.48
+       Spr 2024-pH,OP        pH 77     10.000        9.9331 0.1481   1.49
+ Spr 2022-pH, Nitrate        pH 61      6.000        5.8344 0.2631   4.51
+      Spr 2020-pH, OP        pH 17     10.000        9.8824 0.1811   1.83
+ Fall 2018-Ammonia,pH        pH 72      6.000        6.0826 0.2020   3.32
+ Fall 2016-pH,Ammonia        pH 82      6.000        6.0665 0.2136   3.52
+Fall 2025-pH, Nitrate   Nitrate 70      8.000        7.2357 1.9518  26.97
+    Fall 2023-Nitrate   Nitrate 61      8.000        7.2361 1.9991  27.63
+ Spr 2022-pH, Nitrate   Nitrate 61     16.000       16.8525 3.0046  17.83
+    Fall 2019-Nitrate   Nitrate 78     12.500       11.2179 3.6818  32.82
+    Fall 2017-Nitrate   Nitrate 65      8.000        7.3231 2.4326  33.22
+    Fall 2024-Ammonia   Ammonia 77      0.600        0.6403 0.0735  11.47
+Fall 2022-Ammonia, OP   Ammonia 67      0.400        0.4537 0.0725  15.97
+    Fall 2020-Ammonia   Ammonia 49      0.600        0.7076 0.0691   9.76
+ Fall 2018-Ammonia,pH   Ammonia 71      0.400        0.4249 0.0580  13.66
+ Fall 2016-pH,Ammonia   Ammonia 81      0.600        0.6472 0.0573   8.85
+
+======================================================================
+PART D: Professional Test Precision vs Within-Stream Variability
+======================================================================
+Rotating Basin QA file (J. Dyer, 2026-08-21): 550 SAMPLEIDs, each with
+a Routine Sample, a Field Duplicate (same sample analysed twice, so test
+variability alone), a Field Replicate (second sample from the stream, so
+test + within-stream variability) and a Field Blank (known zero).
+Per J. Dyer's 2026-08-28 annotation 10, Routine-vs-Duplicate is the
+like-for-like contrast against the volunteer within-visit pairs above.
+
+         Parameter N_dup MAD_dup Median_dup N_rep MAD_rep Median_rep Stream_component_MAD Rep_over_dup_ratio N_blank Blank_median Blank_max
+Chloride  Chloride   531  1.5278      0.081   533  2.0018        0.1                0.474               1.31     531         0.25       7.3
+DO              DO     1    1.13       1.13   494  0.3462       0.17              -0.7838               0.31       0          NaN       NaN
+pH              pH     0     NaN        NaN   527  0.0596       0.03                  NaN                NaN       0          NaN       NaN
+Nitrate    Nitrate   536  0.0056        0.0   538  0.0116      0.001                0.006               2.07     531         0.01      0.04
+OP              OP   536  0.0009      0.001   538  0.0024      0.001               0.0015               2.67     531       0.0025    0.0025
+
+Objective 2 headline, like-for-like test precision:
+Parameter  Vol_MAD  Pro_test_MAD  Pro_test+stream_MAD  Vol_over_pro_test  Pro_N_dup
+ Chloride   2.3097        1.5278               2.0018               1.51        531
+       DO   0.5400        1.1300               0.3462                NaN          1
+       OP   0.0053        0.0009               0.0024               5.89        536
+       pH   0.0253           NaN               0.0596                NaN          0
+  Nitrate   0.0337        0.0056               0.0116               6.02        536
+
+DO and pH carry 1 and 0 Field Duplicates respectively, so no
+like-for-like test-precision contrast is possible for the two
+meter-read parameters. This mirrors the Objective 1 gap, where DO
+also has no known-standard QA record.

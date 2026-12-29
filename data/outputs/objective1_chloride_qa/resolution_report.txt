@@ -1,0 +1,46 @@
+OBJECTIVE 1 (CHLORIDE): QA ACCURACY AND KIT RESOLUTION
+Generated: 2026-09-29 23:33:38
+
+PART A: accuracy against known standards
+--------------------------------------------------------------
+867 readings, 13 sessions, [np.float64(22.0), np.float64(28.0), np.float64(72.0), np.float64(87.0), np.float64(90.0), np.float64(180.0), np.float64(260.0)] mg/L standards.
+Excluded Spr 2013: sheet documents its own standard failing QC: a 37.5 mg/L mixture assayed at 55-65 mg/L on repeated attempts.
+
+By session:
+           Known         Kit    N  Mean_bias_mgL  Mean_bias_drops
+Session                                                          
+Fall 2007   22.0   Low range   86          3.203            0.641
+Sum 2008    22.0   Low range   47          4.489            0.898
+Sum 2010    22.0   Low range   61          5.869            1.174
+Fall 2021   28.0   Low range   55          6.818            1.364
+Spr 2016    28.0   Low range   83          6.458            1.292
+Spr 2025    28.0   Low range   74          5.446            1.089
+Sum 2007    72.0   Low range   45         10.444            2.089
+Fall 2017   87.0   Low range   66          3.455            0.691
+Spr 2023    87.0   Low range   30         10.167            2.033
+Fall 2011   90.0   Low range   56          0.804            0.161
+Fall 2014  180.0  High range  106         32.453            1.623
+Fall 2019  180.0  High range   78         26.667            1.333
+Sum 2009   260.0  High range   80         37.250            1.862
+
+Sessions with positive mean bias: 13 of 13
+
+By kit range:
+              N                       Standards  Mean_bias_mgL  Median_bias_mgL  Mean_bias_drops  Median_bias_drops  Mean_pct_error
+Kit                                                                                                                                
+High range  264                  [180.0, 260.0]         32.197             40.0            1.610                2.0          15.958
+Low range   603  [22.0, 28.0, 72.0, 87.0, 90.0]          5.318              7.0            1.064                1.4          16.330
+
+PART B: kit resolution in the volunteer field record
+--------------------------------------------------------------
+3426 readings with a usable value.
+  Low Range: n=2880 (84.1%), median 35, max 180, 100.0% on the 5 mg/L grid
+  High Range: n=546 (15.9%), median 160, max 1440, 100.0% on the 20 mg/L grid
+Above the 100 mg/L range switch: 523 (15.3%)
+Above the 400 mg/L dilution threshold: 8 (0.2%)
+
+A fixed endpoint overshoot is therefore worth 5 mg/L below the
+switch and 20 mg/L above it. That is the step structure J. Dyer
+predicted on 2026-09-11, in a different place and from a different
+cause: the range switch, not a dilution protocol, which applies to
+only 8 readings.

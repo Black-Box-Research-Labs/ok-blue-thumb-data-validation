@@ -1,0 +1,8 @@
+{
+  "scripts/objective2_precision.py": "7002aaae5ec2f492af69d60319fa004f6e6e79dc7d04f073dae1ee10b2593081",
+  "scripts/phase2_lme_analysis.py": "a8e7ad736837b548c4747d8a3180d820fa99d4bc9e9b25fc95e8712df90d3554",
+  "data/raw/arcgis_volunteer_all_params.csv": "0d69696a340ad4991c7aefeb990608127f170924fc2384224e89f216693d5015",
+  "data/raw/arcgis_volunteer_chloride.csv": "fab937143781b2dddc003470d587cfd01cc20f7d9b81570ea01f61bc7fa1c9ce",
+  "data/raw/qa_rotating_basin_4.4-3.5.xlsx": "9f8a5af7cb374ce2b05a06da8da65230a4e0bb1845ab854459ba6261b856a0a0",
+  "data/outputs/phase2_lme/replicate_diffs.csv": "c8d9adbd3b033dc8c304f6ab323923f34a38a1d944d7c59dc8d84bf331a670bb"
+}

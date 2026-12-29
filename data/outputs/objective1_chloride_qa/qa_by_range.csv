@@ -1,0 +1,3 @@
+Kit,N,Standards,Mean_bias_mgL,Median_bias_mgL,Mean_bias_drops,Median_bias_drops,Mean_pct_error
+High range,264,"[180.0, 260.0]",32.197,40.0,1.61,2.0,15.958
+Low range,603,"[22.0, 28.0, 72.0, 87.0, 90.0]",5.318,7.0,1.064,1.4,16.33
