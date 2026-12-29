@@ -1,5 +1,6 @@
-# Data files (too large for git)
+# Generated or legacy raw exports; track the pinned manuscript input explicitly.
 data/raw/*.csv
+!data/raw/arcgis_volunteer_all_params.csv
 data/raw/*.zip
 data/processed/*.csv
 data/outputs/*.csv
