@@ -1,0 +1,6 @@
+,N_visits,Pct_exact_%,Pct_within_1step_%,Mean_abs_diff_mgL,Median_abs_diff_mgL,Mean_abs_diff_steps,Median_CV_%,Q1_CV_%,Q3_CV_%,Mean_CV_%,Ranges
+Chloride,3416,72.3,97.4,2.3097,0.0,0.313,0.0,0.0,4.29,2.72,"High Range n=543 step=20, Low Range n=2873 step=5"
+DO,3424,56.7,91.2,0.54,0.0,0.561,0.0,0.0,6.73,4.06,"High Range n=3321 step=1, Low Range n=103 step=0.2"
+OP,3421,64.9,83.6,0.0053,0.0,0.537,0.0,0.0,13.56,9.56,"High Range n=6 step=0.333, Low Range n=3263 step=0.007, Mid Range n=152 step=0.033"
+pH,3273,85.4,90.4,0.0253,0.0,0.253,0.0,0.0,0.0,0.23,single n=3273 step=0.1
+Nitrate,3425,96.6,99.6,0.0337,0.0,0.034,0.0,0.0,0.0,4.03,single n=3425 step=1

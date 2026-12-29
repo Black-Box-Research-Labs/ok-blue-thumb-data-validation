@@ -1,0 +1,6 @@
+,Parameter,N_dup,MAD_dup,Median_dup,N_rep,MAD_rep,Median_rep,Stream_component_MAD,Rep_over_dup_ratio,N_blank,Blank_median,Blank_max
+Chloride,Chloride,531,1.5278,0.081,533,2.0018,0.1,0.474,1.31,531,0.25,7.3
+DO,DO,1,1.13,1.13,494,0.3462,0.17,-0.7838,0.31,0,,
+pH,pH,0,,,527,0.0596,0.03,,,0,,
+Nitrate,Nitrate,536,0.0056,0.0,538,0.0116,0.001,0.006,2.07,531,0.01,0.04
+OP,OP,536,0.0009,0.001,538,0.0024,0.001,0.0015,2.67,531,0.0025,0.0025

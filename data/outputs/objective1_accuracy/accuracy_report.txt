@@ -1,0 +1,43 @@
+OBJECTIVE 1: VOLUNTEER KIT ACCURACY AGAINST KNOWN STANDARDS
+Generated: 2026-08-20 11:15:29
+Source: kim_qa_results.xlsx
+Sessions: 2016–2026  |  Parameters: OP, pH, Nitrate, Ammonia
+Note: DO not present in QA dataset (gap for Objective 1)
+
+EXCLUDED SESSIONS (analogous to Spring 2013 chloride exclusion):
+  Spr 2020-pH, OP (OP): wheel-read anomaly documented in Kim's notes
+
+SUMMARY BY PARAMETER
+======================================================================
+               Units    N  Sessions  Mean error  ±95% CI  Median error      SD  Mean % error Direction
+Parameter                                                                                             
+Ammonia       mg/L N  345         5      0.0509   0.0074           0.0  0.0703          9.78      HIGH
+Nitrate       mg/L N  335         5     -0.5734   0.3008          -1.0  2.8090         -6.79       LOW
+OP         mg/L as P  381         5      0.0053   0.0045           0.0  0.0447          6.26      HIGH
+pH          pH units  380         6      0.0191   0.0237           0.0  0.2357          0.50      HIGH
+
+BY SESSION
+======================================================================
+                                       N  mean_reading  mean_error      sd
+param   session               known                                       
+Ammonia Fall 2016-pH,Ammonia  0.600   81        0.6472      0.0472  0.0573
+        Fall 2018-Ammonia,pH  0.400   71        0.4249      0.0249  0.0580
+        Fall 2020-Ammonia     0.600   49        0.7076      0.1076  0.0691
+        Fall 2022-Ammonia, OP 0.400   67        0.4537      0.0537  0.0725
+        Fall 2024-Ammonia     0.600   77        0.6403      0.0403  0.0735
+Nitrate Fall 2017-Nitrate     8.000   65        7.3231     -0.6769  2.4326
+        Fall 2019-Nitrate     12.500  78       11.2179     -1.2821  3.6818
+        Fall 2023-Nitrate     8.000   61        7.2361     -0.7639  1.9991
+        Fall 2025-pH, Nitrate 8.000   70        7.2357     -0.7643  1.9518
+        Spr 2022-pH, Nitrate  16.000  61       16.8525      0.8525  3.0046
+OP      Fall 2022-Ammonia, OP 0.120   65        0.1302      0.0102  0.0465
+        Spr 2017-OP           0.100   85        0.1043      0.0043  0.0112
+        Spr 2019-OP           0.088   89        0.0838     -0.0042  0.0159
+        Spr 2024-pH,OP        0.060   77        0.0719      0.0119  0.0848
+        Spr 2026-OP           0.120   65        0.1267      0.0067  0.0211
+pH      Fall 2016-pH,Ammonia  6.000   82        6.0665      0.0665  0.2136
+        Fall 2018-Ammonia,pH  6.000   72        6.0826      0.0826  0.2020
+        Fall 2025-pH, Nitrate 5.500   71        5.6845      0.1845  0.1976
+        Spr 2020-pH, OP       10.000  17        9.8824     -0.1176  0.1811
+        Spr 2022-pH, Nitrate  6.000   61        5.8344     -0.1656  0.2631
+        Spr 2024-pH,OP        10.000  77        9.9331     -0.0669  0.1481

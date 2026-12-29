@@ -1,0 +1,5 @@
+Parameter,Units,N,Sessions,Mean error,±95% CI,Median error,SD,Mean % error,Direction
+Ammonia,mg/L N,345,5,0.0509,0.0074,0.0,0.0703,9.78,HIGH
+Nitrate,mg/L N,335,5,-0.5734,0.3008,-1.0,2.809,-6.79,LOW
+OP,mg/L as P,381,5,0.0053,0.0045,0.0,0.0447,6.26,HIGH
+pH,pH units,380,6,0.0191,0.0237,0.0,0.2357,0.5,HIGH
